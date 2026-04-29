@@ -1,0 +1,48 @@
+---
+import type { ActiveNav } from "../layouts/BaseLayout.astro";
+
+interface Props {
+  activeNav: ActiveNav;
+}
+
+const { activeNav } = Astro.props;
+
+const links: { href: string; label: string; key: ActiveNav }[] = [
+  { href: "/", label: "Home", key: "home" },
+  { href: "/projects", label: "Projects", key: "projects" },
+  { href: "/resume", label: "Resume", key: "resume" },
+  { href: "/contact", label: "Contact", key: "contact" },
+];
+
+const baseLink = "transition-colors duration-200";
+const inactive = "text-slate-400 hover:text-lime-300";
+const active = "text-lime-400 border-b-2 border-lime-400 pb-1 hover:text-lime-300";
+---
+
+<header
+  class="fixed top-0 w-full z-50 border-b border-slate-800/50 bg-slate-950/80 backdrop-blur-md font-h1 antialiased"
+>
+  <nav class="flex items-center justify-between px-6 lg:px-12 h-16 max-w-7xl mx-auto">
+    <a href="/" class="text-lg font-bold tracking-tight text-slate-50">Tyrannical</a>
+
+    <div class="hidden md:flex items-center space-x-8">
+      {
+        links.map((link) => (
+          <a
+            href={link.href}
+            class={`${baseLink} ${activeNav === link.key ? active : inactive}`}
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </div>
+
+    <a
+      href="/contact"
+      class="bg-primary-container text-lime-400 border border-secondary px-5 py-2 text-sm font-semibold rounded hover:bg-secondary hover:text-on-secondary transition-all duration-200 active:scale-95"
+    >
+      Get in Touch
+    </a>
+  </nav>
+</header>

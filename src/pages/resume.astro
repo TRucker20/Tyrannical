@@ -1,0 +1,233 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Resume | Tyrannical" activeNav="resume">
+  <main class="relative pt-32 pb-section-padding px-6 lg:px-12 max-w-7xl mx-auto">
+
+    <!-- Fixed dot-grid background -->
+    <div class="fixed inset-0 grid-reveal opacity-10 pointer-events-none -z-10"></div>
+
+    <!-- Header -->
+    <header class="mb-stack-lg border-l-4 border-secondary pl-6">
+      <h1 class="font-h1 text-h1 text-on-surface mb-2">Resume</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        Software Engineer and CS graduate student at UC San Diego, specializing in machine learning,
+        app development, and cloud infrastructure.
+      </p>
+    </header>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter relative">
+
+      <!-- Left: Experience & Education -->
+      <div class="lg:col-span-8 space-y-section-padding">
+
+        <!-- Experience -->
+        <section>
+          <div class="flex items-center gap-4 mb-stack-lg">
+            <span class="material-symbols-outlined text-secondary">work</span>
+            <h2 class="font-h2 text-h2 text-on-surface">Experience</h2>
+          </div>
+
+          <div class="space-y-12">
+
+            <!-- Job 1 -->
+            <div class="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-outline-variant">
+              <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-secondary shadow-[0_0_10px_rgba(164,214,76,0.5)]"></div>
+              <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                <h3 class="font-h2 text-[20px] text-on-surface">Software Engineer</h3>
+                <span class="font-code-sm text-code-sm text-secondary bg-secondary-container/10 px-3 py-1 border border-secondary/20">JAN 2026 — PRESENT</span>
+              </div>
+              <div class="text-on-tertiary-container font-label-caps tracking-widest mb-4">TRUNEURA LLC</div>
+              <ul class="space-y-3 text-on-surface-variant list-none">
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Developed a production-ready mobile app focused on providing medical information to help reduce cognitive decline.</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Built the full application stack utilizing Flask, Google Cloud Platform, and Flutter.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-outline-variant">
+              <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-outline-variant"></div>
+              <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                <h3 class="font-h2 text-[20px] text-on-surface">Technical Operations Specialist</h3>
+                <span class="font-code-sm text-code-sm text-on-surface-variant bg-surface-container px-3 py-1 border border-outline-variant">JUL 2025 — PRESENT</span>
+              </div>
+              <div class="text-on-tertiary-container font-label-caps tracking-widest mb-4">CXPERTS</div>
+              <ul class="space-y-3 text-on-surface-variant list-none">
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Facilitated the sales engineering pipeline with Fullstory Onboarding through configuration support.</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Leveraged GCP and Python to build operations automation tools including an Asana Task automator and streamlined A/B Test Approval process via Google Cloud Run.</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Deployed integrations and automated workflows using Linux-based virtual machines on Google Compute Engine.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="relative pl-8 before:absolute before:left-0 before:top-2 before:w-px before:bg-outline-variant">
+              <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-outline-variant"></div>
+              <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-4">
+                <h3 class="font-h2 text-[20px] text-on-surface">MSIIP Intern</h3>
+                <span class="font-code-sm text-code-sm text-on-surface-variant bg-surface-container px-3 py-1 border border-outline-variant">JUN 2024 — MAY 2025</span>
+              </div>
+              <div class="text-on-tertiary-container font-label-caps tracking-widest mb-4">OAK RIDGE NATIONAL LABORATORY</div>
+              <ul class="space-y-3 text-on-surface-variant list-none">
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Worked at the intersection of manufacturing and machine learning, leveraging TensorFlow Keras, NumPy, and Scikit Learn to expose optimization opportunities in metal stamping processes.</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Built RAG architectures using LangChain and Ollama to improve team research efficiency.</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="text-secondary mt-1">/</span>
+                  <span>Co-authored "Intelligent Manufacturing Support: Specialized LLMs for Composite Material Processing and Equipment Operation," published at the International Manufacturing Science and Engineering Conference.</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+          <div class="flex items-center gap-4 mb-stack-lg">
+            <span class="material-symbols-outlined text-secondary">school</span>
+            <h2 class="font-h2 text-h2 text-on-surface">Education</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 bg-surface-container border border-outline-variant hover:border-secondary transition-colors">
+              <div class="font-code-sm text-secondary mb-2">2024 — 2026</div>
+              <h4 class="font-h2 text-[18px] text-on-surface mb-1">M.S. in Computer Science</h4>
+              <div class="text-on-surface-variant text-sm font-label-caps mb-2">UC San Diego</div>
+              <div class="font-code-sm text-on-surface-variant text-xs">GPA: 3.7 / 4.0</div>
+            </div>
+            <div class="p-6 bg-surface-container border border-outline-variant hover:border-secondary transition-colors">
+              <div class="font-code-sm text-secondary mb-2">2020 — 2024</div>
+              <h4 class="font-h2 text-[18px] text-on-surface mb-1">B.S. in Cognitive Science</h4>
+              <div class="text-on-surface-variant text-sm font-label-caps mb-2">UC San Diego — ML & Neural Computation</div>
+              <div class="font-code-sm text-on-surface-variant text-xs">GPA: 3.8 / 4.0</div>
+            </div>
+          </div>
+          <div class="mt-6 p-4 bg-surface-container-lowest border border-outline-variant">
+            <div class="font-label-caps text-on-tertiary-container text-xs mb-2">RELEVANT COURSEWORK</div>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant text-xs">Machine Learning Algorithms</span>
+              <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant text-xs">Differentiable Programming</span>
+              <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant text-xs">Computer Vision</span>
+              <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant text-xs">Algorithm Design & Analysis</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right: Skills & Projects -->
+      <aside class="lg:col-span-4 space-y-section-padding">
+
+        <!-- Technical Stack -->
+        <section>
+          <div class="flex items-center gap-4 mb-stack-lg">
+            <span class="material-symbols-outlined text-secondary">terminal</span>
+            <h2 class="font-h2 text-h2 text-on-surface">Technical Stack</h2>
+          </div>
+
+          <div class="space-y-8">
+
+            <!-- Languages -->
+            <div>
+              <h4 class="font-label-caps text-on-tertiary-container mb-4">LANGUAGES</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Python</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">C++</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">C#</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">JavaScript</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Java</span>
+              </div>
+            </div>
+
+            <!-- Machine Learning -->
+            <div>
+              <h4 class="font-label-caps text-on-tertiary-container mb-4">MACHINE LEARNING</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">TensorFlow / Keras</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">PyTorch</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Scikit-Learn</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">NumPy</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Pandas</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Matplotlib</span>
+              </div>
+            </div>
+
+            <!-- NLP / LLMs -->
+            <div>
+              <h4 class="font-label-caps text-on-tertiary-container mb-4">NLP / LLMS</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">LangChain</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">LlamaIndex</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Ollama</span>
+              </div>
+            </div>
+
+            <!-- App & Cloud -->
+            <div>
+              <h4 class="font-label-caps text-on-tertiary-container mb-4">APP & CLOUD</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Flutter</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Flask</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">GCP</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">React.js</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">Node.js</span>
+                <span class="bg-surface-container-low border border-outline-variant px-3 py-1 font-code-sm text-on-surface-variant">SQL / NoSQL</span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Highlighted Projects -->
+        <section>
+          <div class="flex items-center gap-4 mb-stack-lg">
+            <span class="material-symbols-outlined text-secondary">folder_special</span>
+            <h2 class="font-h2 text-h2 text-on-surface">Projects</h2>
+          </div>
+          <div class="space-y-4">
+            <div class="p-4 border-l-2 border-tertiary bg-surface-container-lowest">
+              <div class="font-h2 text-[16px] text-on-surface mb-1">Optimization of Image Filtering</div>
+              <div class="text-on-surface-variant text-xs font-label-caps mb-2">UCSD</div>
+              <p class="text-on-surface-variant text-sm">Exposed parallelism and optimized image filtering within the Pynq-Z2 SoC using C++ through the AMD Xilinx ecosystem.</p>
+            </div>
+            <div class="p-4 border-l-2 border-tertiary bg-surface-container-lowest">
+              <div class="font-h2 text-[16px] text-on-surface mb-1">MRI Image Classifier</div>
+              <div class="text-on-surface-variant text-xs font-label-caps mb-2">UCSD</div>
+              <p class="text-on-surface-variant text-sm">Built an image classifier to detect and identify brain cancer across a variety of MRI images.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quote -->
+        <div class="p-6 bg-primary-container border border-secondary/30 relative overflow-hidden">
+          <div class="absolute -right-4 -bottom-4 text-[120px] opacity-[0.03] rotate-12 pointer-events-none material-symbols-outlined">code</div>
+          <h4 class="font-code-sm text-secondary mb-3">// Published Research</h4>
+          <p class="font-body-md text-on-surface-variant italic">
+            "Intelligent Manufacturing Support: Specialized LLMs for Composite Material Processing and Equipment Operation" — IMSEC
+          </p>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+</BaseLayout>
